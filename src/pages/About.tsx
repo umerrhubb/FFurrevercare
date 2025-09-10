@@ -238,13 +238,7 @@ const About: React.FC = () => {
             Whether you're a pet owner, veterinarian, or shelter, you can be part of 
             our community dedicated to improving the lives of pets everywhere.
           </p>
-          <motion.button
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.95 }}
-            className="bg-white text-mauve-600 px-8 py-3 rounded-full font-poppins font-semibold text-lg hover:shadow-lg transition-shadow"
-          >
-            Get Started Today
-          </motion.button>
+     
         </motion.div>
       </div>
     </div>
